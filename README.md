@@ -4,6 +4,12 @@
 
 SmartCatalog is a responsive multi-category product catalog web application that dynamically renders product data from JSON. Users can browse products across different categories, search in real-time, and view detailed specifications for each item.
 
+## Live Demo
+
+**Live Deployment:** [PASTE_VERCEL_URL_HERE]
+
+**GitHub Repository:** [https://github.com/Harshit-24/smartcatalog-dynamic-catalog](https://github.com/Harshit-24/smartcatalog-dynamic-catalog)
+
 ## Key Features
 
 - **Dynamic Product Rendering** – All products are loaded from a JSON data source
