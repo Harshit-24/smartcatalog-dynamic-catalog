@@ -6,9 +6,9 @@ SmartCatalog is a responsive multi-category product catalog web application that
 
 ## Live Demo
 
-**Live Deployment:** [PASTE_VERCEL_URL_HERE]
+**Live Deployment:** https://smartcatalog-dynamic-catalog.vercel.app/
 
-**GitHub Repository:** [https://github.com/Harshit-24/smartcatalog-dynamic-catalog](https://github.com/Harshit-24/smartcatalog-dynamic-catalog)
+**GitHub Repository:** https://github.com/Harshit-24/smartcatalog-dynamic-catalog
 
 ## Key Features
 
